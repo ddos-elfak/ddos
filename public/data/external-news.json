@@ -5,8 +5,13 @@
       "title": "Elektronski fakultet",
       "url": "https://www.elfak.ni.ac.rs/informacije/novosti-i-obavestenja",
       "feedUrl": "https://www.elfak.ni.ac.rs/informacije/novosti-i-obavestenja?format=feed&type=rss",
-      "checkedAt": "2026-11-30T02:00:27.989Z",
+      "checkedAt": "2026-11-30T15:43:41.400Z",
       "items": [
+        {
+          "title": "Одржана 18. SAUM конференција",
+          "url": "https://www.elfak.ni.ac.rs/informacije/novosti-i-obavestenja/odrzana-18-saum-konferencija",
+          "date": "2026-11-30"
+        },
         {
           "title": "Свечана додела награда и признања студентима",
           "url": "https://www.elfak.ni.ac.rs/informacije/novosti-i-obavestenja/dodela-nagrada-priznanja-2026",
@@ -46,11 +51,6 @@
           "title": "ПЕС 2026",
           "url": "https://www.elfak.ni.ac.rs/informacije/novosti-i-obavestenja/pes-2026",
           "date": "2026-10-16"
-        },
-        {
-          "title": "Додела златних индекса 2026",
-          "url": "https://www.elfak.ni.ac.rs/informacije/novosti-i-obavestenja/dodela-zlatnih-indeksa-2026",
-          "date": "2026-10-14"
         }
       ]
     },
@@ -58,7 +58,7 @@
       "id": "sip",
       "title": "SIP: studentska obaveštenja",
       "url": "https://sip.elfak.ni.ac.rs/",
-      "checkedAt": "2026-11-30T02:00:29.973Z",
+      "checkedAt": "2026-11-30T15:43:43.092Z",
       "items": [
         {
           "title": "Winter Cyber Camp 2026 : бесплатан камп сајбер безбедности за студенте",
@@ -141,7 +141,7 @@
       "id": "instagram",
       "title": "DDOS na Instagramu",
       "url": "https://www.instagram.com/ddos_elfak/",
-      "checkedAt": "2026-11-30T02:00:30.308Z",
+      "checkedAt": "2026-11-30T15:43:43.378Z",
       "items": []
     }
   ]
